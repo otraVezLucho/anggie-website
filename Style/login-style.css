@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
 *{
     margin: 0;
     padding: 0;
@@ -55,8 +57,16 @@ html, body{
     padding: 0 8%;
     gap: 0.5rem;
     color: #fff;
-    background-color: var(--navbar-color);
-    font-size: 45px;
+    background:linear-gradient(30deg,#5f7057, #394931);
+    font-size: 28px;
+    box-sizing: border-box;
+    font-family:"Josefin Sans", sans-serif;
+}
+.sanar{
+    font-family:"Josefin Sans", sans-serif;
+    font-size: 70px;
+    line-height: 50px;
+    font-weight:500;
 }
 
 .login-inputs{
@@ -69,6 +79,11 @@ html, body{
     align-items: center;
     gap: 0.5rem;
     color: #fff;
+}
+.login-inputs h2{
+    font-family:"Josefin Sans", sans-serif;
+    font-size: 40px;
+    font-weight: 400;
 }
 .login-inputs span{
     font-size: 14px;
@@ -93,8 +108,10 @@ html, body{
 .email-input:focus, .password-input:focus{
     border: 1px solid var(--navbar-color);
 }
-.welcome-message{
-    height: 100%;
-    width: 50%;
-    box-sizing: border-box;
+.login-button{
+    margin: 10px 0;
+    height: 35px;
+    width: 150px;
+    border-radius:20px ;
+    border: none;
 }
