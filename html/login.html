@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="es">
-    <header>
+    <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Inicio Sesión</title>
         <link rel="stylesheet" href="../Style/login-style.css">
-    </header>
+    </head>
     <body>
         <section class="login-section">
+
+
             <div class="login-container"> 
                 <div class="welcome-message">
                     <p class="sanar">Sanar</p>
@@ -16,15 +18,40 @@
                 <div class="login-inputs">
                     <h2>Bienvenido</h2>
                     <label for="email"></label>
-                    <input type="text" class="email-input" id="email" name="email-input" placeholder="Ingrese su email o nombre de usuario">
+                    <input type="email" class="email-input" id="email" name="email-input" placeholder="Ingrese su email o nombre de usuario">
                     <label for="password"></label>
-                    <input type="password" name="pass" class="password-input" id="password", placeholder="Ingrese su contraseña">
-                    <button type="button" class="login-button">Iniciar Sesión</button>
-                    <span>¿Aún no tienes una cuenta? <a href="">registrate</a></span>
+                    <input type="password" name="pass" class="password-input" id="password" placeholder="Ingrese su contraseña">
+                    <button type="button" class="button-type-1">Iniciar Sesión</button>
+                    <span>¿Aún no tienes una cuenta? <a href="#" class="register-a">Regístrate</a></span>
                 </div>
-            
             </div>
+
+
+            <div class="register-container-hidden">
+                <div class="title-register-container">
+                    <h3>Completa tu registro y podrás enviarme preguntas o agendar consultas.</h3>
+                </div>
+                <div class="inputs-container">
+
+                    <label for="name" class="register-input-label"></label>
+                    <input type="text" class="register-input-field" placeholder="Nombre" id="name">
+                    <label for="last-name" class="register-input-label"></label>
+                    <input type="text" class="register-input-field" placeholder="Apellido" id="last-name">
+                    <label for="email" class="register-input-label"></label>
+                    <input type="email" class="register-input-field" placeholder="Correo - ejemplo@gmail.com" id="email">
+                    <label for="phone-number" class="register-input-label"></label>
+                    <input type="text" class="register-input-field" placeholder="+(57) numero de contacto" id="phone-number">
+                    <label for="password" class="register-input-label"></label>
+                    <input type="password" class="register-input-field" placeholder="contraseña" id="password">
+                    <label for="confirm-password" class="register-input-label"></label>
+                    <input type="password" class="register-input-field" placeholder="confirmar-contraseña" id="confirm-password">
+                    <div class="buttons"><button type="button" class="button-type-1"> Volver </button><button type="button" class="button-type-1"> Registrarse </button></div>
+                </div>
+            </div>
+
+
         </section>
+        <script src="../App/login.js"></script>
     </body>
 
 </html>
